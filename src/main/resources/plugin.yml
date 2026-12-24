@@ -1,0 +1,26 @@
+name: CoinSMP
+version: '1.0'
+main: com.coinsmp.CoinSMP
+api-version: '1.21'
+commands:
+  balance:
+    description: Check your coin account
+    aliases: [bal]
+  deposit:
+    description: Put coin items into your account
+    usage: /deposit [amount]
+  withdraw:
+    description: Take coins out as items
+    usage: /withdraw <amount>
+  pay:
+    description: Send coins to an online player
+    usage: /pay <player> <amount>
+  shop:
+    description: Open the coin shop
+  coinsadmin:
+    description: Manage accounts
+    usage: /coinsadmin <add|remove|set> <player> <amount> OR /coinsadmin reload
+    permission: coinsmp.admin
+permissions:
+  coinsmp.admin:
+    default: op

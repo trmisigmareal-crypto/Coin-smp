@@ -1,0 +1,19 @@
+# Coins dropped on the ground when you kill a player
+player-kill-coins: 10
+# Minutes before killing the SAME player drops coins again (stops farming)
+same-player-cooldown-minutes: 10
+# Hostile mobs: chance (0.0 - 1.0) to drop coins, and how many
+mob-drop-chance: 0.25
+mob-drop-coins: 1
+
+# Shop items. price is taken from your account.
+shop:
+  - { item: COOKED_BEEF, amount: 16, price: 8 }
+  - { item: GOLDEN_APPLE, amount: 1, price: 30 }
+  - { item: ENDER_PEARL, amount: 4, price: 25 }
+  - { item: ARROW, amount: 32, price: 10 }
+  - { item: IRON_SWORD, amount: 1, price: 20 }
+  - { item: DIAMOND_SWORD, amount: 1, price: 80 }
+  - { item: DIAMOND_PICKAXE, amount: 1, price: 100 }
+  - { item: DIAMOND_CHESTPLATE, amount: 1, price: 150 }
+  - { item: TOTEM_OF_UNDYING, amount: 1, price: 250 }
